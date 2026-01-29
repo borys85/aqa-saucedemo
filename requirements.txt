@@ -1,0 +1,7 @@
+selenium==4.21.0
+pytest==8.2.2
+pytest-allure-adaptor==1.7.10
+allure-pytest==2.13.5
+webdriver-manager==4.0.2
+pytest-html==4.1.1
+pytest-xdist==3.6.1
